@@ -1,0 +1,26 @@
+app:
+  name: telegram-deepseek-bot
+  regions: sin  # Singapore region
+
+services:
+  - name: bot
+    type: web
+    instance_type: free
+    plan: free
+    port: 8080
+    docker:
+      dockerfile: Dockerfile
+      dockerfile_path: ./Dockerfile
+    env:
+      - key: TELEGRAM_BOT_TOKEN
+        value: "8679879780:AAFCiYeiwyTjA-2uQu1UcNvViT9XCp9Jgqo"
+      - key: ALLOWED_USER_IDS
+        value: "1536301920"
+      - key: DEEPSEEK_API_KEY
+        value: "sk-3dd434cb6f624d6c8ce5e83bcd7cfac5"
+      - key: DEEPSEEK_BASE_URL
+        value: "https://api.deepseek.com/v1"
+      - key: DEEPSEEK_MODEL
+        value: "deepseek-chat"
+      - key: SYSTEM_PROMPT
+        value: "Anda adalah asisten AI yang membantu, ramah, dan efisien. Balas dalam bahasa Indonesia kecuali pengguna berbicara dalam bahasa lain."
