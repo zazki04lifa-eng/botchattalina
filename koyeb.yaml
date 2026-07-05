@@ -1,6 +1,6 @@
 app:
   name: telegram-deepseek-bot
-  regions: sin  # Singapore region
+  regions: was  # Washington DC region (free tier supported)
 
 services:
   - name: bot
