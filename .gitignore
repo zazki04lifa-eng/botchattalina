@@ -27,8 +27,8 @@ Thumbs.db
 # Deployment
 koyeb.exe
 *.zip
+pythonanywhere_deploy.py
 
 # Railway
 .railway/
 .railway-config-*/
-railway.json
